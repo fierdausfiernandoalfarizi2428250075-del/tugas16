@@ -1,0 +1,20 @@
+{
+  "members": [
+    {
+      "id": 1,
+      "name": "Budi Santoso",
+      "relationship": "Ayah",
+      "place_of_birth": "Cirebon",
+      "dob": "1970-01-01",
+      "job": "Wiraswasta"
+    },
+    {
+      "id": 2,
+      "name": "Siti Aminah",
+      "relationship": "Ibu",
+      "place_of_birth": "Cirebon",
+      "dob": "1975-01-01",
+      "job": "Ibu Rumah Tangga"
+    }
+  ]
+}
